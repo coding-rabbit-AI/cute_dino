@@ -2,6 +2,12 @@
 
 Minecraft **26.2 · Fabric · Java Edition**
 
+::: tip 2026 시즌 결산 · COBBLEVERSE WRAPPED
+다섯 명의 트레이너, 하나의 세계. 함께한 317.38시간의 모험을 돌아보세요.
+
+[2026 시즌 결산 보기 →](/recap/2026)
+:::
+
 ## 서버 주소 안내
 
 <div class="server-status-card">
